@@ -1,0 +1,15 @@
+# conda env create -f swingline_environment.yml && conda activate swingline
+# Build headers for ../headless/build.sh plus the Python packages of the scripts.
+name: swingline
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - c-compiler
+  - libegl-devel
+  - libgl-devel
+  - numpy
+  - pillow
+  - tqdm
+  # optional, only for --apply_preprocess:
+  # - opencv

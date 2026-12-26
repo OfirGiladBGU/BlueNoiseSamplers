@@ -1,0 +1,7 @@
+archive/
+Python/
+data_*/
+out/
+code/
+output/
+__pycache__/
